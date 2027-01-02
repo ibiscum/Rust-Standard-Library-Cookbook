@@ -4,5 +4,5 @@ name = "chapter-seven"
 version = "0.1.0"
 edition = "2024"
 [dependencies]
-rand = "0.4.2"
+rand = "0.10.3"
 rayon = { workspace = true }
